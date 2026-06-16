@@ -1,0 +1,373 @@
+﻿
+Running 1 test using 1 worker
+
+Navigating to local server...
+BROWSER CONSOLE: [vite] connecting...
+BROWSER CONSOLE: [vite] connected.
+BROWSER CONSOLE: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'nav')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'heroTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'totalProjects')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'newsTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'schemesTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'servicesTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'taxTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'complaintTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'cleanTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'smartTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'agriTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'govTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'nav')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'sarpanch')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'mapTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'galleryTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'emergencyTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'brandName')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'chatbotWelcome')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'nav')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'heroTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'totalProjects')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'newsTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'schemesTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'servicesTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'taxTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'complaintTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'cleanTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'smartTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'agriTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'govTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'nav')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'sarpanch')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'mapTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'galleryTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'emergencyTitle')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'brandName')
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'chatbotWelcome')
+BROWSER CONSOLE ERROR: The above error occurred in the <Header> component:
+
+    at Header (http://localhost:8080/src/components/Header.tsx:33:29)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <HeroSection> component:
+
+    at HeroSection (http://localhost:8080/src/components/HeroSection.tsx:27:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <DashboardSection> component:
+
+    at DashboardSection (http://localhost:8080/src/components/DashboardSection.tsx:71:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <NewsSection> component:
+
+    at NewsSection (http://localhost:8080/src/components/NewsSection.tsx:48:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <SchemesSection> component:
+
+    at SchemesSection (http://localhost:8080/src/components/SchemesSection.tsx:48:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <ServicesSection> component:
+
+    at ServicesSection (http://localhost:8080/src/components/ServicesSection.tsx:72:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <TaxSection> component:
+
+    at TaxSection (http://localhost:8080/src/components/TaxSection.tsx:64:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <ComplaintSection> component:
+
+    at ComplaintSection (http://localhost:8080/src/components/ComplaintSection.tsx:27:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <CleanVillageSection> component:
+
+    at CleanVillageSection (http://localhost:8080/src/components/CleanVillageSection.tsx:48:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <SmartVillageSection> component:
+
+    at SmartVillageSection (http://localhost:8080/src/components/SmartVillageSection.tsx:60:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <AgricultureSection> component:
+
+    at AgricultureSection (http://localhost:8080/src/components/AgricultureSection.tsx:60:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <GovernanceSection> component:
+
+    at GovernanceSection (http://localhost:8080/src/components/GovernanceSection.tsx:56:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <AboutSection> component:
+
+    at AboutSection (http://localhost:8080/src/components/AboutSection.tsx:27:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <MembersSection> component:
+
+    at MembersSection (http://localhost:8080/src/components/MembersSection.tsx:26:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <MapSection> component:
+
+    at MapSection (http://localhost:8080/src/components/MapSection.tsx:57:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <GallerySection> component:
+
+    at GallerySection (http://localhost:8080/src/components/GallerySection.tsx:57:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <EmergencySection> component:
+
+    at EmergencySection (http://localhost:8080/src/components/EmergencySection.tsx:52:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <Footer> component:
+
+    at Footer (http://localhost:8080/src/components/Footer.tsx:26:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER CONSOLE ERROR: The above error occurred in the <ChatbotUI> component:
+
+    at ChatbotUI (http://localhost:8080/src/components/ChatbotUI.tsx:43:19)
+    at div
+    at Index
+    at RenderedRoute (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3331:8)
+    at Routes (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3774:8)
+    at Router (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:3722:18)
+    at BrowserRouter (http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=6eae11f6:4401:8)
+    at Provider (http://localhost:8080/node_modules/.vite/deps/dist-CyMVyZuW.js?v=6eae11f6:48:12)
+    at TooltipProvider (http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=6eae11f6:1989:10)
+    at LanguageProvider (http://localhost:8080/src/contexts/LanguageContext.tsx:24:36)
+    at QueryClientProvider (http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=6eae11f6:2496:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+BROWSER UNCAUGHT EXCEPTION: TypeError: Cannot read properties of undefined (reading 'nav')
+Done waiting.
+  Γ£ô  1 test-console.spec.ts:3:1 ΓÇ║ capture console errors (3.6s)
+
+  1 passed (5.4s)
